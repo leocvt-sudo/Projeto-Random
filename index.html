@@ -19,7 +19,21 @@
 
     <button onclick="generateNumber()">Sortear</button>
     <p class="result" aria-live="polite"></p>
+
+    <section class="commit-section" aria-labelledby="commit-title">
+        <div class="commit-heading">
+            <p class="commit-eyebrow">POR TRÁS DO PROJETO</p>
+            <h2 id="commit-title">A evolução do Random</h2>
+            <p>Acompanhe as mudanças e descubra como este projeto está sendo construído.</p>
+        </div>
+        <ol class="commit-list" id="commit-list"></ol>
+        <p class="commit-status" id="commit-status" role="status" aria-live="polite">Carregando commits...</p>
+        <button class="load-more-commits" id="load-more-commits" type="button" hidden>
+            Carregar mais commits
+        </button>
+    </section>
+
+    <script src="./scripts.js"></script>
 </body>
-<script src="./scripts.js"></script>
 
 </html>
